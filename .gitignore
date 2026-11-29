@@ -1,0 +1,37 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Node / Expo
+**/node_modules/
+**/.expo/
+**/.expo-shared/
+**/dist/
+**/build/
+**/coverage/
+
+# Android local files
+**/.gradle/
+**/.cxx/
+**/local.properties
+**/captures/
+*.iml
+.idea/
+*.apk
+*.aab
+*.p12
+*.keystore
+*.jks
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Historical scratch files should not be added to version control.
+*.backup
+*.bak
+*.orig
+*.rej
+*~

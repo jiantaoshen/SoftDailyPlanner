@@ -1,0 +1,34 @@
+@import 'tailwindcss' source(none);
+@import 'uniwind';
+
+@source './App.tsx';
+@source './src';
+
+@theme {
+  /* Background & Surface */
+  --color-canvas: #faf9f6;
+  --color-white: #ffffff;
+  --color-panel: #eef0e9;
+
+  /* Typography */
+  --color-ink: #26352d;
+  --color-muted: #5e6b61;
+  --color-placeholder: #626e64;
+  --color-inactive: #858d83;
+
+  /* Border & Overlay */
+  --color-line: #dde2d9;
+  --color-overlay: #24372b88;
+
+  /* Semantic */
+  --color-danger: #a52d38;
+
+  /* Primary Accent */
+  --color-accent: #2d4739;
+  --color-accent-fill: #9caf88;
+  --color-accent-foreground: #203529;
+
+  /* Active Widget */
+  --color-widget-active: #e8b49a;
+  --color-widget-active-ink: #713b2b;
+}

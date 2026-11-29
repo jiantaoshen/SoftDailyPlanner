@@ -1,0 +1,42 @@
+<resources>
+  <!-- A shared two-line row: time range on the left, title and status on the right. -->
+  <style name="WidgetSection">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:paddingTop">5dp</item>
+    <item name="android:paddingBottom">3dp</item>
+    <item name="android:textSize">13sp</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textColor">#202A29</item>
+    <item name="android:includeFontPadding">false</item>
+    <item name="android:singleLine">true</item>
+  </style>
+  <style name="WidgetTime">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textColor">#596563</item>
+    <item name="android:includeFontPadding">false</item>
+    <item name="android:singleLine">true</item>
+    <item name="android:ellipsize">end</item>
+  </style>
+  <style name="WidgetLine">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:textSize">15sp</item>
+    <item name="android:textColor">#202A29</item>
+    <item name="android:includeFontPadding">false</item>
+    <item name="android:singleLine">true</item>
+    <item name="android:ellipsize">end</item>
+  </style>
+  <style name="WidgetDetail">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:textSize">12sp</item>
+    <item name="android:textColor">#596563</item>
+    <item name="android:includeFontPadding">false</item>
+    <item name="android:singleLine">true</item>
+    <item name="android:ellipsize">end</item>
+  </style>
+</resources>
